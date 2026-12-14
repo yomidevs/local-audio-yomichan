@@ -14,6 +14,6 @@ if __name__ == "__main__":
     attempt_init_db()
 
     print("Running local audio server in debug mode...")
-    httpd = DebugTCPServer((HOSTNAME, PORT), LocalAudioHandler)
+    httpd = DebugTCPServer(("0.0.0.0", PORT), LocalAudioHandler)
     httpd.serve_forever()
 
