@@ -240,6 +240,19 @@ Although the audio is fetched online, this vastly improves coverage compared to 
 standard Yomitan sources and this local audio server.
 
 
+## Remote access (other devices / tailnet)
+
+The server now binds to `0.0.0.0`, so it is reachable from other devices.
+Audio file URLs returned by the server use the host the client used to reach it,
+so remote browsers get working URLs instead of `127.0.0.1`.
+
+When using Yomitan on a remote device, set the Custom URL audio source to the
+machine running the server, for example:
+
+```
+http://<machine-ip-or-hostname>:5050/?term={term}&reading={reading}
+```
+
 ## Troubleshooting
 These are additional instructions and tips if something doesn't work as expected.
 
